@@ -1,5 +1,3 @@
-# Download, Install, Servers
-
 ## Download
 You may download the latest release here:
 * [Download latest POPS* release](https://github.com/Fraternalilab/POPS/releases/latest)
