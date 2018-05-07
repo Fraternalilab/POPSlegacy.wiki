@@ -2,7 +2,7 @@
 
 ## Download
 You may download the latest release here:
-* [Download latest POPS*](https://github.com/Fraternalilab/POPS/releases/latest)
+* [Download latest POPS* release](https://github.com/Fraternalilab/POPS/releases/latest)
 
 ## Install
 POPS* comes with INSTALL instructions. Briefly, you need to have the GNU Make program installed
@@ -28,8 +28,8 @@ pops --cite
 for a list of citations related to the POPS* program and servers.
 
 POPS* releases are linked to Zenodo and can be cited via their DOI:
-* [POPS* v1.8.0](https://zenodo.org/record/55408)
+* [POPS* v1.8.0 DOI](https://zenodo.org/record/55408)
 
 ## Servers
-[POPS* webserver](https://mathbio.crick.ac.uk/wiki/POPS)
-[POPSCOMP webserver](https://mathbio.crick.ac.uk/wiki/POPSCOMP)
+* [POPS* webserver](https://mathbio.crick.ac.uk/wiki/POPS)
+* [POPSCOMP webserver](https://mathbio.crick.ac.uk/wiki/POPSCOMP)
