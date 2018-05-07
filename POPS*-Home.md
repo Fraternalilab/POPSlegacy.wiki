@@ -29,5 +29,12 @@ POPS* releases are linked to Zenodo and can be cited via their DOI:
 * [POPS* v1.8.0 DOI](https://zenodo.org/record/55408)
 
 ## Servers
-* [POPS* webserver](https://mathbio.crick.ac.uk/wiki/POPS)
-* [POPSCOMP webserver](https://mathbio.crick.ac.uk/wiki/POPSCOMP)
+We have web servers running for POPS* and POPSCOMP.
+You may input a PDB identifier or upload your own PDB structure.
+* [POPS* web server](https://mathbio.crick.ac.uk/wiki/POPS)
+* [POPSCOMP web server](https://mathbio.crick.ac.uk/wiki/POPSCOMP)
+
+## Issues
+If you encounter any issue with POPS* or POPSOMP, please raise that in the
+*Issues* tab on this GitHub page and don't forget to provide sufficient information
+for debugging, for example the input file and error output of the problematic run.
