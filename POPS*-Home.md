@@ -1,4 +1,4 @@
-# Welcome to the POPS wiki!
+# Download, Install, Servers
 
 ## Download
 You may download the latest release here:
