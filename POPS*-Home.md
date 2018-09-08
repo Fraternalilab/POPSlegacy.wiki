@@ -8,7 +8,7 @@ and run these instructions on the command line:
 ```
 tar -zxvf pops-?.?.?.tar.gz  (replace the '?'s with the version numbering)
 cd pops-?.?.?
-./bootstrap
+./bootstrap (or ./reconf)
 ./configure
 make
 make check (optional)
