@@ -11,6 +11,7 @@ cd pops-?.?.?
 ./bootstrap
 ./configure
 make
+make check (optional)
 make install  (as root user)
 ```
 The *make* command creates the *pops* program (binary file) src/pops.
